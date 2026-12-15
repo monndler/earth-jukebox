@@ -1,8 +1,18 @@
-# OceanEcho
+# OceanEcho (Earth Jukebox)
 
 > **Listen to the Earth. Discover Its Changing Voice.**
 > An accessibility-first web "jukebox" that turns NASA Earth visualization frames into sound, in the browser, in real time.
 > Built by team OceanEcho for the 2026 NASA Space Apps Challenge, *The Earth Information Jukebox* ("Earth Jukebox").
+
+**[Live Demo](https://earth-jukebox-zeta.vercel.app/)** · Use headphones, low volume first.
+
+![OceanEcho](docs/preview.png)
+
+> Demo video (with sound): [link YouTube atau video]
+
+**Built with:** React · TypeScript · Vite · Web Audio API · Vitest
+
+**My role:** [isi: bagian yang lu kerjain, misalnya sound mapping, UI, aksesibilitas]
 
 **Status: working prototype.** The app builds, passes its tests and is deployed. It has not yet been tested with screen readers or with blind and low-vision listeners, and the Air Quality track is **experimental** until it has been tested by ear. See [Status](#status) for exactly what is and is not verified.
 
