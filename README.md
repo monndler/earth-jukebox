@@ -8,11 +8,13 @@
 
 ![OceanEcho](docs/preview.png)
 
-> Demo video (with sound): [link YouTube atau video]
+**Demo video (with sound):**
+
+https://github.com/user-attachments/assets/5ee46658-c6a3-4b99-88f5-951d8adea406
 
 **Built with:** React · TypeScript · Vite · Web Audio API · Vitest
 
-**My role:** [isi: bagian yang lu kerjain, misalnya sound mapping, UI, aksesibilitas]
+**My role:** Lead web developer. Refactored the team's HTML prototype into a React + TypeScript app, built the front-end, improved the UI/UX, and handled deployment on Vercel. Concept and initial prototype by the team (a teammate on HTML).
 
 **Status: working prototype.** The app builds, passes its tests and is deployed. It has not yet been tested with screen readers or with blind and low-vision listeners, and the Air Quality track is **experimental** until it has been tested by ear. See [Status](#status) for exactly what is and is not verified.
 
